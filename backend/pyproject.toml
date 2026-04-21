@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "RAG-based product recommendation agent for electronics"
 requires-python = ">=3.11"
 
-dependencies = ["fastapi[standard]>=0.115.0", "python-dotenv>=1.0.0"]
+dependencies = ["fastapi[standard]>=0.115.0", "python-dotenv>=1.2.2"]
 
 [build-system]
 requires = ["hatchling"]
